@@ -179,7 +179,7 @@
     "mz": "^2.7.0",
     "nanoid": "^3.3.11",
     "negotiator": "^0.6.3",
-    "next": "^15.3.2",
+    "next": "15.3.8",
     "node-gyp-build": "^4.8.4",
     "node-releases": "^2.0.19",
     "normalize-path": "^3.0.0",
